@@ -1,34 +1,14 @@
-orders = [1200, 2500, 800, 1750, 3000]
+def factorial(n):
+    if n < 0:
+        print("Error: Negative number is not allowed")
+        return
 
-total_revenue = 0
-discount_count = 0
+    if n == 0 or n == 1:
+        return 1
 
-print("Order Amount | Discount | Final Amount")
+    return n * factorial(n - 1)
 
-for order in orders:
 
-    if order >= 2000:
-        discount = 15
-
-    elif order >= 1500:
-        discount = 10
-
-    elif order > 1000:
-        discount = 7
-
-    else:
-        discount = 0
-
-    discount_amount = order * discount / 100
-
-    final_amount = order - discount_amount
-
-    total_revenue = total_revenue + final_amount
-
-    if discount > 0:
-        discount_count = discount_count + 1
-
-    print(order, "|", discount, "% |", final_amount)
-
-print("Total Revenue:", total_revenue)
-print("Discounted Orders:", discount_count)
+print(factorial(5))
+print(factorial(0))
+factorial(-3)

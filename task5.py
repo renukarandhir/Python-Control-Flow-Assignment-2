@@ -1,23 +1,8 @@
-daily = [200, 150, 0, 400, 50, -1, 3001]
+prices = [100, 250, 400, 1200, 50, 2000, 850]
 
-total_sales = 0
+expensive = list(filter(lambda x: x > 500, prices))
 
-for sale in daily:
+normal = list(filter(lambda x: x <= 500, prices))
 
-    if sale == -1:
-
-        print("Corrupted data found.")
-        break
-
-    elif sale == 0:
-
-        print("No sales today.")
-        continue
-
-    elif sale > 0:
-
-        total_sales = total_sales + sale
-
-        print("Running Total:", total_sales)
-
-print("Final Total:", total_sales)
+print("Prices Above 500:", expensive)
+print("Prices 500 or Below:", normal)

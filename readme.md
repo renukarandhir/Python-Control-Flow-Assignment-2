@@ -1,43 +1,86 @@
-# Assignment 2 – Python Control Flow
+# Python Assignment 3 – Functions
 
-## Name
-Renuka Randhir
+## 📌 Project Overview
 
-## Objective
-To practice Python conditional statements and looping constructs through simple e-commerce order processing programs.
+This assignment focuses on Python functions and their variations
+through practical billing and utility automation problems.
 
-## Topics Covered
-- If, elif and else
-- For loop
-- While loop
-- Break and continue
-- Lists
-- Basic arithmetic
-- User input validation
+The assignment demonstrates reusable functions for price
+calculations, GST calculations, discounts, filtering products,
+and generating summaries.
 
-## Tasks
+## 🎯 Topics Covered
 
-### Task 1: Discount Rules
-Calculates discounts, tax and the final order amount based on predefined conditions.
+- User-Defined Functions
+- Recursive Functions
+- Lambda Functions
+- map()
+- filter()
+- Default Arguments
+- Menu-Driven Programs
 
-### Task 2: Process Multiple Orders
-Processes multiple orders using a for loop and calculates total revenue and discounted orders.
+## 📂 Assignment Tasks
 
-### Task 3: User Menu
-Allows users to add orders, view discounted totals and quit the program using a while loop.
+| Task | Topic | Description |
+|------|-------|-------------|
+| 1 | User-Defined Function | Calculate price after discount |
+| 2 | Recursion | Calculate factorial |
+| 3 | Lambda Function | Calculate GST |
+| 4 | map() | Apply GST to a list of prices |
+| 5 | filter() | Filter expensive products |
+| 6 | Combined Functions | Apply discount and filter prices |
+| 7 | Menu-Driven Program | Add, average and find maximum price |
 
-### Task 5: Loop Control
-Processes daily sales using break and continue to handle corrupted data and zero-sales days.
+## 🛠️ Technologies Used
 
-## How to Run
+- Python 3
+- VS Code
+- GitHub
 
-Open the folder in VS Code and run each Python file separately.
+## 📁 Project Structure
+
+```text
+Python-Assignment-3-Functions/
+├── task1_discount.py
+├── task2_factorial.py
+├── task3_gst.py
+├── task4_map.py
+├── task5_filter.py
+├── task6_process_prices.py
+├── task7_menu.py
+└── README.md
+```
+
+## ▶️ How to Run
+
+1. Clone the repository.
+2. Open the project in VS Code.
+3. Run any Python file using the terminal.
 
 Example:
 
-`python task1.py`
+```bash
+python task1_discount.py
+```
 
-## Requirements
-Python 3
+## 💡 Key Learnings
 
-No external libraries are required.
+- Creating reusable Python functions.
+- Understanding recursion and base conditions.
+- Using lambda functions for calculations.
+- Processing lists using map() and filter().
+- Using default arguments.
+- Building menu-driven applications.
+
+## 📋 Requirements
+
+- Python 3.x
+- No external libraries required.
+
+## 👩‍💻 Author
+
+**Renuka Randhir**
+
+Aspiring AI Engineer | Python Developer
+
+GitHub: [renukarandhir](https://github.com/renukarandhir)
